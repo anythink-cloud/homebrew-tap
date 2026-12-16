@@ -1,45 +1,45 @@
 class Anythink < Formula
   desc "CLI and MCP server for the Anythink backend-as-a-service platform"
   homepage "https://github.com/anythink-cloud/anythink-cli"
-  version "0.2.42"
+  version "0.2.43"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-osx-arm64"
-      sha256 "6ca0c912bf054ab0391dcb70dd9cddbe5d4fb1a6dbacdbb59e1f8b7d7b2a19a4"
+      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-osx-arm64"
+      sha256 "e1750b83d8708376a91cab7dd32bc938692da510f94002d1d1393b82d2305802"
 
       resource "mcp" do
-        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-mcp-osx-arm64"
-        sha256 "e9b8450c5a942bb6773a875f85c9f3526be8892406b43f1bd087bcc3c83fe99b"
+        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-mcp-osx-arm64"
+        sha256 "521f5a473090000b89c5782b07f8bfbc25150affcb8ca83fe53d7fb90aeefea3"
       end
     else
-      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-osx-x64"
-      sha256 "eb5c20f739ce99e12f9a8373cd41213edf5ff2ada080a567d7eb2c9cc32b7ad1"
+      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-osx-x64"
+      sha256 "649f1fade61a7f56ecaf3f96c3945338b46acb5d6f9f984e7fa2a77fcd59cf94"
 
       resource "mcp" do
-        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-mcp-osx-x64"
-        sha256 "726edb53154ce7c67c65db6a574fe514693e53e975c195cae4b6a2d1b5d23ba6"
+        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-mcp-osx-x64"
+        sha256 "158f707d9a10e0efa468a47f9b1ea33dda031c3dcecf5d3c5408baf282bca1a3"
       end
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-linux-arm64"
-      sha256 "526bd9c1a211f6412adaf3ae5d0fd0333a20325ecd25c7d6b45b3e4350216cba"
+      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-linux-arm64"
+      sha256 "4bbb59bda13203972693412040e54e1407332253465990ec6618bd9e9175d4f9"
 
       resource "mcp" do
-        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-mcp-linux-arm64"
-        sha256 "688552b4dc9024dbb04bcb2b00d4e70d2150fcabd94de4aee45887e3d4745ea2"
+        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-mcp-linux-arm64"
+        sha256 "2bd852370957171de97e25af83dd9352682ac94baa0f2c36ffbd20a87dc35cf0"
       end
     else
-      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-linux-x64"
-      sha256 "71faac33dcb7e38ec280208c81fe295ed2d99e027465a1353ecb5763cda10a76"
+      url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-linux-x64"
+      sha256 "ce920ff5e9552f37d06ee58a8749ec882eca76c10b4c81a5488e4ad0760403c9"
 
       resource "mcp" do
-        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.42/anythink-mcp-linux-x64"
-        sha256 "82e06625e817e185369c0801d8b29dc33ec6a5723411365f72e1bbe9613a1a54"
+        url "https://github.com/anythink-cloud/anythink-cli/releases/download/v0.2.43/anythink-mcp-linux-x64"
+        sha256 "20a560c0d0a9a9fa88cf0b24a5cf90a17a83ef2c603087dfc4671804038622ae"
       end
     end
   end
